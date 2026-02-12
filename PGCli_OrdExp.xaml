@@ -1,0 +1,103 @@
+﻿<Page x:Class="SagGest.PGCli_OrdExp"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SagGest"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="800"
+      Title="PGCli_OrdExp">
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="135"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="200"/>
+            <RowDefinition Height="15"/>
+
+        </Grid.RowDefinitions>
+        <StackPanel Orientation="Horizontal" Grid.Row="0">
+            <Border CornerRadius="5" Background="#FF3399FF" Width="200" Height="25" Margin="5,3,10,0" HorizontalAlignment="Left">
+                <TextBlock x:Name="TBCliente" HorizontalAlignment="Left" Margin="10,0,0,0" Text="" VerticalAlignment="Top" Width="180" FontSize="16" Foreground="White" />
+            </Border>
+            <Border CornerRadius="5" Background="Green" Height="26" Margin="0,3,10,0" Width="580">
+                <TextBlock x:Name="TBTitOrd" HorizontalAlignment="Left" Margin="10,0,0,0" Text="" VerticalAlignment="Top" FontSize="16" Foreground="White" />
+            </Border>
+        </StackPanel>
+
+
+        <Border CornerRadius="10" Grid.Row="2"  BorderBrush="Black" BorderThickness="1" VerticalAlignment="Top" Height="125" Margin="5,10,5,0">
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal">
+                    <StackPanel Orientation="Vertical" Margin="0,10,0,0" VerticalAlignment="Top">
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="GreenYellow" >
+                            <TextBlock Width="100" FontSize="12" Text="Impo.Vendita" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpimponibileordi" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="Red">
+                            <TextBlock Width="100" FontSize="12" Text="Impo.Magazz." Foreground="White" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpimponibilearti" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right" Foreground="White"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="GreenYellow" >
+                            <TextBlock Width="100" FontSize="12" Text="Impo.Ricavo" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpimponibilericavo" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                    </StackPanel>
+
+                    <StackPanel Orientation="Vertical" Margin="0,20,0,0" VerticalAlignment="Top">
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="LightGray" >
+                            <TextBlock Width="70" FontSize="12" Text="IVA base" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpivabase" Width="50" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="LightGray" >
+                            <TextBlock Width="70" FontSize="12" Text="Ric.default" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpricaricobase" Width="50" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                    </StackPanel>
+                    <StackPanel Orientation="Vertical" Margin="0,10,0,0" VerticalAlignment="Top">
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="GreenYellow" >
+                            <TextBlock Width="100" FontSize="12" Text="Ivato Vendita" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpivatoordi" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="Red">
+                            <TextBlock Width="100" FontSize="12" Text="Ivato Magazz." Foreground="White" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpivatoarti" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right" Foreground="White"/>
+                        </StackPanel>
+                        <StackPanel Orientation="Horizontal" Margin="5,5,5,0" Background="GreenYellow" >
+                            <TextBlock Width="100" FontSize="12" Text="Ivato Ricavo" Margin="2,2,0,2" />
+                            <TextBlock x:Name="LBexpivatoricavo" Width="80" FontSize="12" Margin="0,2,2,2" TextAlignment="Right"/>
+                        </StackPanel>
+                    </StackPanel>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Margin="5,5,5,0" >
+                    <StackPanel Orientation="Horizontal" Background="LightGray" Width="245" >
+                        <TextBlock FontSize="12" Text="Imponibile su ricarica default" Margin="2,2,2,2" />
+                        <TextBlock x:Name="LBexpimponivilericbase" FontSize="12" Margin="20,2,2,2" TextAlignment="Right"/>
+                    </StackPanel>
+                    <StackPanel Orientation="Horizontal" Margin="22,0,0,0" Background="LightGray" Width="245">
+                        <TextBlock FontSize="12" Text="Ivato su Ric.Default" Margin="2,2,0,2" />
+                        <TextBlock x:Name="LBexpivatoricbase" FontSize="12" Margin="20,2,2,2" TextAlignment="Right"/>
+                    </StackPanel>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+        <Border CornerRadius="10" Grid.Row="4"  BorderBrush="Black" BorderThickness="1" VerticalAlignment="Top" Height="120" Margin="5">
+            <StackPanel Orientation="Horizontal">
+                <TextBox x:Name="TBAnnota" Text="" Margin="10,10,10,10" Width="350" Height="100" HorizontalAlignment="Left" TextWrapping="WrapWithOverflow" MinLines="4" />
+                <StackPanel Orientation="Vertical">
+                    <Label Content="Annotazioni" FontWeight="Bold"/>
+
+                    <Button x:Name="BTCliPGMod_Save" Margin="0,8,15,0" Style="{StaticResource StyleButton}" Padding="1,1,1,1" Click="BTCliPGMod_Save_Click" >
+                        <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                            <Image Source="/img/BTmatita.png" Height="20" />
+                            <TextBlock HorizontalAlignment="Right" VerticalAlignment="Center" Margin="5,0,0,0">Salva</TextBlock>
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

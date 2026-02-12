@@ -1,0 +1,166 @@
+﻿<Page x:Class="SagGest.PGFor_ModAna"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:SagGest"
+      mc:Ignorable="d" d:DesignWidth="800"
+      Title="PGFor_ModAna" Height="620">
+
+    <Grid>
+        <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="35"/>
+            <RowDefinition Height="10"/>
+            <RowDefinition Height="300"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="80"/>
+            <RowDefinition Height="15"/>
+            <RowDefinition Height="180"/>
+            <RowDefinition Height="15"/>
+        </Grid.RowDefinitions>
+        <Border CornerRadius="10" BorderBrush="Black" BorderThickness="1" Background="White" Margin="5,0,5,0" >
+            <StackPanel Orientation="Horizontal">
+                <StackPanel>
+                    <TextBlock x:Name="tipoPGModFor" Text="Modifica (ID:)" Margin="10,3,0,0" FontWeight="Bold" FontSize="14" Height="21" Background="#FF09A21D" Foreground="White" Padding="10,0,10,0"/>
+                </StackPanel>
+                <StackPanel Height="16" Margin="200,0,0,0" Width="100" HorizontalAlignment="Center" VerticalAlignment="Center">
+                    <TextBlock x:Name="TBSalvaFade" Text="... Salvataggio ..." FontSize="12" Opacity="0" HorizontalAlignment="Center" Padding="15,0" FontWeight="Bold">
+                        <TextBlock.Background>
+                            <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                                <GradientStop Color="#FF00C5FF" Offset="1"/>
+                                <GradientStop Color="White" Offset="0.243"/>
+                            </LinearGradientBrush>
+                        </TextBlock.Background>
+                    </TextBlock>
+                </StackPanel>
+
+            </StackPanel>
+
+        </Border>
+        <Border CornerRadius="10" BorderBrush="Black" BorderThickness="1" Background="White" Grid.Row="2"  Margin="5,0,5,0">
+
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Fornitore" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXDitta" Width="462" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Indirizzo" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXIndirizzo" Width="462" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="C.A.P." FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXCAP" Width="40" Margin="0,0,0,0" Height="21"/>
+                    <Label Content="Città" FontSize="14" Margin="10,0,0,0" Width="40" Height="28"/>
+                    <TextBox x:Name="TXCitta" Width="281" Margin="10,0,0,0" Height="21"/>
+                    <Label Content="Prov." FontSize="14" Margin="10,0,0,0" Width="40"/>
+                    <TextBox x:Name="TXProvincia" Width="20" Margin="10,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Nazione" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <ComboBox x:Name="CBidnazioni" Width="200" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Tel.(1)" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXTelef1" Width="105" Margin="0,0,0,0" Height="21"/>
+                    <Label Content="Tel.(2)" FontSize="14" Margin="10,0,0,0" Width="50" Height="28"/>
+                    <TextBox x:Name="TXTelef2" Width="105" Margin="10,0,0,0" Height="21"/>
+                    <Label Content="Cell." FontSize="14" Margin="10,0,0,0" Width="50"/>
+                    <TextBox x:Name="TXFax" Width="110" Margin="10,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Cod.Fisc." FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXCodFisc" Width="200" Margin="0,0,0,0" Height="21"/>
+                    <Label Content="P.IVA" FontSize="14" Margin="10,0,0,0" Width="50" Height="28"/>
+                    <TextBox x:Name="TXPIVA" Width="190" Margin="10,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="e-Mail" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXemail" Width="462" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="PEC" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXpec" Width="462" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Sito WEB" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXweb" Width="462" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Tipologia Fornitore" FontSize="14" Margin="10,0,0,0" Width="150" Height="28"/>
+                    <ComboBox x:Name="CBTipo" Width="200" Height="21"/>
+                    <Button x:Name="BTGesTiFor_Mod" Margin="10,0,0,0" Style="{StaticResource StyleButton}" Width="30" Click="BTGesTiFor_Mod_Click">
+                        <StackPanel Orientation="Horizontal">
+                            <Image Source="/img/BTmatita.png" Height="19" />
+                        </StackPanel>
+                    </Button>
+                </StackPanel>
+            </StackPanel>
+        </Border>
+        <Border CornerRadius="10" BorderBrush="Black" BorderThickness="1" Background="White" Grid.Row="4"  Margin="5,0,5,0">
+
+            <StackPanel Orientation="Vertical">
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Referente" FontSize="14" Margin="10,10,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXReferente" Width="462" Margin="0,10,0,0" Height="21"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                    <Label Content="Tel.(1)" FontSize="14" Margin="10,0,0,0" Width="100" Height="28"/>
+                    <TextBox x:Name="TXcellrefere" Width="105" Margin="0,0,0,0" Height="21"/>
+                </StackPanel>
+                
+            </StackPanel>
+        </Border>
+        <Border CornerRadius="10" BorderBrush="Black" BorderThickness="1" Background="White" Grid.Row="6"  Margin="5,0,150,25">
+            <StackPanel Orientation="Horizontal" VerticalAlignment="Top">
+                <TextBox x:Name="TXAnnotazioni" Width="400" Margin="10,15,0,0" Height="130" TextWrapping="Wrap"/>
+            </StackPanel>
+        </Border>
+        <Label Content="Note Fornitore" FontSize="12" Margin="20,0,0,118" Grid.Row="5" Width="100" Background="#FFFBF8F8" HorizontalAlignment="Left" Grid.RowSpan="2" />
+        <StackPanel Orientation="Vertical" HorizontalAlignment="Right" Grid.Row="6">
+
+            <Button x:Name="BTForPGMod_Save" Margin="0,8,15,0" Style="{StaticResource StyleButton}" Padding="1,1,1,1" Click="BTForPGMod_Save_Click" >
+                <StackPanel Orientation="Horizontal" HorizontalAlignment="Left">
+                    <Image Source="/img/BTmatita.png" Height="20" />
+                    <TextBlock HorizontalAlignment="Right" VerticalAlignment="Center" Margin="5,0,0,0">Salva</TextBlock>
+                </StackPanel>
+            </Button>
+
+        </StackPanel>
+        
+    </Grid>
+    <!-- Finestra modifiche nascosta-->
+    <Rectangle x:Name="OverlayRectangle" Fill="Black"  Opacity="0.2" Visibility="Collapsed" Panel.ZIndex="1000" />
+        <Border x:Name="DraggableBorder" Visibility="Collapsed" CornerRadius="10" BorderBrush="Black" BorderThickness="1" VerticalAlignment="Top" Height="400" Width="300" Margin="0,50,0,0" Background="White" Panel.ZIndex="1000" MouseDown="DraggableBorder_MouseDown" MouseMove="DraggableBorder_MouseMove" MouseUp="DraggableBorder_MouseUp">
+            <Border.Effect>
+                <DropShadowEffect />
+            </Border.Effect>
+            <StackPanel Orientation="Vertical">
+                <StackPanel.Background>
+                    <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+                        <GradientStop Color="#FF9E9B9B"/>
+                        <GradientStop Color="White" Offset="0.05"/>
+                    </LinearGradientBrush>
+                </StackPanel.Background>
+
+                <Grid Cursor="Hand">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="Auto" />
+                        <ColumnDefinition Width="*" />
+                        <ColumnDefinition Width="Auto" />
+                    </Grid.ColumnDefinitions>
+                    <TextBlock x:Name="TitFRMod" TextWrapping="NoWrap" Text="Finestra" Margin="10,5,0,5"   FontSize="14" Grid.Column="0" FontWeight="Bold" />
+                    <Button x:Name="WinModClose" Width="30" Height="30" HorizontalAlignment="Right" Grid.Column="2" BorderBrush="{x:Null}" Background="{x:Null}" Click="WinModClose_Click">
+                        <Image Source="/img/CloseWin.png" Width="30" />
+                    </Button>
+
+                </Grid>
+                <Frame x:Name="FRMain" Margin="0,5,0,5" NavigationUIVisibility="Hidden" ScrollViewer.VerticalScrollBarVisibility="Auto" Width="auto" HorizontalContentAlignment="Stretch"/>
+
+            </StackPanel>
+
+        </Border>
+
+    </Grid>
+</Page>

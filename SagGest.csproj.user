@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="Current" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup />
+  <ItemGroup>
+    <Compile Update="PGCli.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGCli_ModAna.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGCli_ModtipoCli.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGCli_OrdExp.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGCli_Paga.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGCli_VenOrd.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGFor.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Update="PGFor_ModAna.xaml.cs">
+      <SubType>Code</SubType>
+    </Compile>
+  </ItemGroup>
+</Project>

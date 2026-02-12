@@ -1,0 +1,219 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\Documents\\source\\repos\\SagGest\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgcli_modana.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgcli_modana.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgfor_modana.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgfor_modana.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgfor_modana.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgfor_modana.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiana.aspx||{57312C73-6202-49E9-B1E1-40EA1A6DC1F6}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgcli_modtipocli.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgcli_modtipocli.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgcli_modtipocli.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgcli_modtipocli.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:utilities.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgfor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgfor.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgfor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgfor.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|f:\\documents\\source\\repos\\saggest\\pgcli_modana.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{7622741D-1803-4C7E-AECE-64DD301A7F09}|SagGest.csproj|solutionrelative:pgcli_modana.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 365,
+          "SelectedChildIndex": 11,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Utilities.cs",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\Utilities.cs",
+              "RelativeDocumentMoniker": "Utilities.cs",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\Utilities.cs",
+              "RelativeToolTip": "Utilities.cs",
+              "ViewState": "AgIAAHsBAAAAAAAAAAAcwLYBAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-03-21T11:10:31.432Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:2:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:1:0:{fabf9319-47eb-497e-b8f6-d9f73fba5f55}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "PGCli_ModtipoCli.xaml.cs",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModtipoCli.xaml.cs",
+              "RelativeDocumentMoniker": "PGCli_ModtipoCli.xaml.cs",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModtipoCli.xaml.cs",
+              "RelativeToolTip": "PGCli_ModtipoCli.xaml.cs",
+              "ViewState": "AgIAAFYAAAAAAAAAAAAYwJEAAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T06:55:59.497Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "PGCli_ModtipoCli.xaml",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModtipoCli.xaml",
+              "RelativeDocumentMoniker": "PGCli_ModtipoCli.xaml",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModtipoCli.xaml",
+              "RelativeToolTip": "PGCli_ModtipoCli.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-21T06:51:14.548Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IFVendiTipo.aspx.cs",
+              "DocumentMoniker": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx.cs",
+              "ToolTip": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx.cs",
+              "RelativeToolTip": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAgwD4AAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-21T06:55:11.367Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "IFVendiTipo.aspx",
+              "DocumentMoniker": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx",
+              "RelativeDocumentMoniker": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx",
+              "ToolTip": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx",
+              "RelativeToolTip": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiTipo.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-21T06:54:32.914Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IFVendiana.aspx",
+              "DocumentMoniker": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiana.aspx",
+              "RelativeDocumentMoniker": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiana.aspx",
+              "ToolTip": "F:\\Documents\\programmazione\\VB\\gestisag\\IFVendiana.aspx",
+              "RelativeToolTip": "..\\..\\..\\programmazione\\VB\\gestisag\\IFVendiana.aspx",
+              "LogicalView": "7651a703-06e5-11d1-8ebd-00a0c90f26ea",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000195|",
+              "WhenOpened": "2025-05-21T06:52:35.009Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PGFor_ModAna.xaml.cs",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGFor_ModAna.xaml.cs",
+              "RelativeDocumentMoniker": "PGFor_ModAna.xaml.cs",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGFor_ModAna.xaml.cs",
+              "RelativeToolTip": "PGFor_ModAna.xaml.cs",
+              "ViewState": "AgIAALMAAAAAAAAAAAApwMoAAABYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T06:58:59.94Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "PGFor.xaml",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGFor.xaml",
+              "RelativeDocumentMoniker": "PGFor.xaml",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGFor.xaml",
+              "RelativeToolTip": "PGFor.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-15T06:49:44.211Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PGCli_ModAna.xaml.cs",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModAna.xaml.cs",
+              "RelativeDocumentMoniker": "PGCli_ModAna.xaml.cs",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModAna.xaml.cs",
+              "RelativeToolTip": "PGCli_ModAna.xaml.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAApwB8BAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-18T06:58:41.72Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "PGCli_ModAna.xaml",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModAna.xaml",
+              "RelativeDocumentMoniker": "PGCli_ModAna.xaml",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGCli_ModAna.xaml",
+              "RelativeToolTip": "PGCli_ModAna.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-05-09T06:50:13.985Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PGFor_ModAna.xaml",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGFor_ModAna.xaml",
+              "RelativeDocumentMoniker": "PGFor_ModAna.xaml",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGFor_ModAna.xaml",
+              "RelativeToolTip": "PGFor_ModAna.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-04-18T06:57:36.614Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "PGFor.xaml.cs",
+              "DocumentMoniker": "F:\\Documents\\source\\repos\\SagGest\\PGFor.xaml.cs",
+              "RelativeDocumentMoniker": "PGFor.xaml.cs",
+              "ToolTip": "F:\\Documents\\source\\repos\\SagGest\\PGFor.xaml.cs",
+              "RelativeToolTip": "PGFor.xaml.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwCkAAAAIAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-04-15T06:55:22.695Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
